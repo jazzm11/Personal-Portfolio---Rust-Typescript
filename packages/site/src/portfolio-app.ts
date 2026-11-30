@@ -198,7 +198,7 @@ class PortfolioApp extends LitElement {
 
       <!-- Projects section -->
       <section class="projects" id="projects">
-        <h2 class="section-title">My Projects</h2>
+        <h2 class="section-title">My Projects (Examples Only)</h2>
 
         ${this.loading
         ? html`<p class="status">Loading projects...</p>`
